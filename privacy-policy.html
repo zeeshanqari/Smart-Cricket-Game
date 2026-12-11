@@ -54,18 +54,18 @@
     <main>
       <h1>Privacy Policy — Smart Cricket Game</h1>
 
-      <p class="updated">Last updated: 30 November 2026.</p>
+      <p class="updated">Last updated: 11 December 2026.</p>
 
       <p>Smart Cricket Game is developed by Zeeshan. This policy explains what information the game collects, where it is stored, and what choices you have.</p>
 
       <h2>Account information</h2>
-      <p>You sign in through Firebase Authentication, either with your email address and a password, or with Google Sign-In.</p>
+      <p>Accounts and sign-in are handled by Supabase, our backend service provider. The main way to sign in is Google Sign-In. You can also create an account with your email address and a password; if you do, a confirmation email is sent to that address and you must confirm it before the account is fully active. Confirmation and password-reset emails are sent for us by Brevo, an email service provider, from &ldquo;Smart Cricket Game&rdquo; &lt;zeeshanqari4@gmail.com&gt;. Brevo receives your email address and the contents of those emails only so it can deliver them.</p>
 
       <h2>Information stored online</h2>
-      <p>Your account data is stored in Firebase Realtime Database. It contains only two things: your profile email address, and your in-game wallet — your balances of coins, silver, gold and diamonds. This is kept so your wallet can be restored when you sign in.</p>
+      <p>Your account data is stored in a Supabase database, operated by Supabase as our service provider (our Supabase project is hosted in Mumbai, India). It includes your profile (username and email address), your in-game wallet — your balances of coins, silver, gold and diamonds — your friends list, gifts, match records, and the other items described in this policy, such as chat messages, feedback, invite and coupon records, and device information used for account security. This is kept so your account, wallet and online play can be restored when you sign in.</p>
 
       <h2>Automatic bug and crash reports</h2>
-      <p>If the game crashes or closes unexpectedly, a bug report is automatically created and sent to the developer's Firebase database.</p>
+      <p>If the game crashes or closes unexpectedly, a bug report is automatically created and sent to the developer&rsquo;s Supabase database.</p>
       <p>A report contains only the following: your device model, your Android version, the game version, the user ID and username of the signed-in account, where in the game the problem happened, and technical error details.</p>
       <p>These reports are used only to find and fix bugs and to improve the game. They are never sold, and they are never shared with advertisers.</p>
       <p>You can control this feature in the game's Settings, using the &ldquo;Automatic bug reports&rdquo; switch. The switch is on by default. If you turn it off, no bug reports are captured or sent.</p>
@@ -80,15 +80,34 @@
       <p>The game shows optional rewarded advertisements provided by Google AdMob. Watching an ad is always the player&rsquo;s choice, and finishing one earns in-game currency. To serve ads, Google may collect and use the device&rsquo;s advertising ID and ad-interaction data as described in Google&rsquo;s own privacy policy. The game itself does not sell personal data to advertisers.</p>
 
       <h2>Friends, Messages and Gifts</h2>
-      <p>Players can add friends by username, exchange text messages with friends, and send gifts of items or in-game currency to friends. Friend lists, messages, gift records and chat reports are stored on the game&rsquo;s online server (Firebase) so they survive reinstalling the app. A message can be read only by the two friends in that conversation. If a player reports a message, the reported message and the surrounding conversation are sent to the developer for review. Blocking a player stops their messages, gifts and friend requests.</p>
+      <p>Players can add friends by username, exchange text messages with friends, and send gifts of items or in-game currency to friends. Friend lists, messages, gift records and chat reports are stored on the game&rsquo;s online server (Supabase) so they survive reinstalling the app. A message can be read only by the two friends in that conversation. If a player reports a message, the reported message and the surrounding conversation are sent to the developer for review. Blocking a player stops their messages, gifts and friend requests.</p>
       <p>In a chat you can also send voice messages of up to one minute. A voice message is stored as audio inside that message on our server so the other player can listen to it.</p>
       <p>You can also chat with your opponent during an online match, using text and voice messages. The same rules in this section apply to match chat.</p>
       <p>All chat messages — text and voice, in friend chats and in match chat — are automatically deleted 24 hours after they are sent. There is no setting to keep them longer.</p>
       <p>If you report a voice message, a copy of that voice recording, and up to two neighbouring voice messages, is sent to the developer with the report so the developer can listen and decide. Reported copies are kept with the report, separate from the 24-hour deletion.</p>
       <p>You can also send voice messages of up to one minute to Howzat, the AI opponent, in her hub&rsquo;s Talk mode and in the in-match chat. Just like her text chat, the audio is sent to Google&rsquo;s Gemini service using your own API key, so she can understand your message and reply. The developer does not receive or keep a copy of these voice messages.</p>
 
+      <h2>Howzat and Google Gemini</h2>
+      <p>Howzat, the AI opponent, works only with your own Google Gemini API key, which you create yourself and enter in the game. Your key is stored only on your device; it is never sent to the developer. When you talk to Howzat, your text messages and voice messages are sent directly from your device to Google&rsquo;s Gemini service using your key, so she can understand and reply. Google&rsquo;s handling of that data is covered by Google&rsquo;s own terms and privacy policy. The developer does not receive or keep copies of your Howzat conversations.</p>
+
+      <h2>Feedback to the developer</h2>
+      <p>In About and Support you can send feedback to the developer: a text message, a voice message of up to one minute, or both. Sending feedback is always your choice, and you must be signed in. To prevent misuse, each account can send at most 3 feedback messages per day.</p>
+      <p>Feedback is stored on our Supabase server together with your account identity and the time it was sent. It can be read by the developer and by authorised team members whom the developer has specifically given feedback access. It is used only to understand players&rsquo; problems and suggestions and to improve the game. Feedback can be deleted after it has been read; it is never sold and never shared with advertisers.</p>
+
+      <h2>Invite rewards and coupon codes</h2>
+      <p>Every player has an invite code that can be shared with new players. When an invite code or a coupon code is redeemed, we store a redemption record on our Supabase server: which account redeemed it, which account issued the invite (for invite codes), the time of redemption, and the device used. Reward gifts paid for invites and coupons are recorded like other gifts. These records are used to pay the rewards, to allow only one redemption per account (and, for coupons, one redemption per device), and to detect and prevent abuse such as fake accounts. The developer can see invite and coupon redemption records in the admin tools for this purpose.</p>
+
+      <h2>Device information, fake-account prevention and security</h2>
+      <p>To protect the game against fake accounts and reward abuse, we collect device information when an account is created and when invite or coupon codes are redeemed: a device ID, the device model and manufacturer, the Android version, the build fingerprint, the screen size and density, and the time zone. This device profile is stored on our Supabase server with your account. It is used only for account security: checking that an invite reward is not claimed by the same device that sent the invite, recognising devices that were used to create fake accounts, and flagging accounts that closely match a blocked device for review by the developer. A close match alone never blocks an account automatically; the developer or an authorised team member decides.</p>
+      <p>Disposable (temporary) email addresses are not allowed. If you try to sign up with a disposable email address, sign-up is refused. Repeated attempts, or creating fake accounts to abuse rewards, will permanently block your device: no new account can be created from a blocked device. A device block record, including the device profile, is kept even if the related account is deleted, so that the block cannot be escaped by deleting the account.</p>
+
+      <h2>Service providers, security and data sharing</h2>
+      <p>We use a small number of service providers, only to run the game: Supabase (accounts, sign-in and the online database described in this policy), Brevo (sending account confirmation and password-reset emails), and Google (Google Sign-In, AdMob advertising, and — only when you use Howzat with your own API key — the Gemini service). These providers process data on our behalf or, for Google Sign-In, AdMob and Gemini, under Google&rsquo;s own privacy policy as described in the relevant sections above.</p>
+      <p>Data sent between the game and our servers is encrypted in transit (HTTPS/TLS). Your information is never sold, and it is never shared with anyone for marketing.</p>
+      <p>Before version 8.0, the game used Google Firebase as its backend. Version 8.0 does not use Firebase. The developer retains an archive copy of the old Firebase data for migration and record-keeping; it is not used by the version 8.0 app.</p>
+
       <h2>Deleting your account</h2>
-      <p>You can delete your account at any time from inside the game: open Profile and choose Delete Account. Deleting your account removes your sign-in account, and your in-game wallet is lost with the account.</p>
+      <p>You can delete your account at any time from inside the game: open Profile and choose Delete Account. Deleting your account removes your sign-in account and the data stored with it on our Supabase server — your profile, wallet, friends list, gifts, match records, feedback and invite/coupon records — and your in-game wallet is lost with the account. You can also ask for deletion by email; see our <a href="https://zeeshanqari.github.io/Smart-Cricket-Game/account-deletion.html">account deletion page</a>. As explained above, a device block record, including the device profile of a blocked device, is kept after deletion so a permanent device block stays in force and cannot be escaped by deleting the account.</p>
 
       <h2>Contact</h2>
       <p>If you have any questions about this policy, write to: zeeshanqari4@gmail.com</p>
